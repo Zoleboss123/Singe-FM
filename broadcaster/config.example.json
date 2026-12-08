@@ -1,0 +1,11 @@
+{
+  "github_playlist_url": "https://raw.githubusercontent.com/TON-COMPTE/Singe-FM/main/playlist.json",
+  "caster_host": "HOST_FOURNI_PAR_CASTER_FM",
+  "caster_port": 8000,
+  "caster_mount": "/MOUNT_FOURNI_PAR_CASTER_FM",
+  "caster_username": "source",
+  "caster_password": "MOT_DE_PASSE_SOURCE",
+  "bitrate_kbps": 96,
+  "ffmpeg_path": "ffmpeg.exe",
+  "cache_directory": "cache"
+}

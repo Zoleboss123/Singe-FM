@@ -1,0 +1,16 @@
+{
+  "station": "Singe FM",
+  "bitrate_kbps": 96,
+  "tracks": [
+    {
+      "title": "Exemple 01",
+      "artist": "À remplacer",
+      "file": "music/exemple-01.mp3"
+    },
+    {
+      "title": "Exemple 02",
+      "artist": "À remplacer",
+      "file": "music/exemple-02.mp3"
+    }
+  ]
+}

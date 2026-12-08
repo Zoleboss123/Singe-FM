@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Singe FM — la radio en direct.">
+  <title>Singe FM — Radio en direct</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="Singe FM accueil"><span class="brand-mark">S</span><span>SINGE<span class="orange"> FM</span></span></a>
+    <span class="top-live"><i></i> RADIO EN LIGNE</span>
+  </header>
+  <main id="accueil">
+    <section class="hero">
+      <p class="eyebrow">LA RADIO QUI NE S'ARRÊTE PAS</p>
+      <h1>Le son.<br><span class="orange">Sans pause.</span></h1>
+      <p class="intro">Bienvenue sur Singe FM. Branche-toi et profite de la sélection.</p>
+      <section class="player-card" aria-label="Lecteur radio">
+        <div class="cover" aria-hidden="true"><span>S</span><small>SINGE FM</small></div>
+        <div class="track-info">
+          <span class="section-label">EN CE MOMENT</span>
+          <h2 id="track-title">Singe FM — Direct</h2>
+          <p id="track-artist">Le flux officiel</p>
+          <div class="live-line"><i></i><span id="stream-status">Prêt à écouter</span></div>
+        </div>
+        <div class="player-controls">
+          <button id="play-button" class="play-button" type="button" aria-label="Écouter"><span id="play-icon">▶</span></button>
+          <label class="volume-label" for="volume">VOLUME</label>
+          <input id="volume" type="range" min="0" max="1" step="0.01" value="0.8">
+        </div>
+        <audio id="radio-audio" preload="none" crossorigin="anonymous"></audio>
+      </section>
+      <p class="hint">Le direct peut prendre quelques secondes à se connecter.</p>
+    </section>
+    <section class="below">
+      <div><span class="section-label">À PROPOS</span><h2>Une radio, une fréquence.</h2><p>Singe FM diffuse un programme musical sélectionné avec soin. Retrouve-nous ici, sur ordinateur comme sur mobile.</p></div>
+      <div class="status-card"><span class="section-label">DIFFUSION</span><strong>En direct</strong><span>Flux audio Caster.fm</span></div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Singe FM</span><span>Fait pour les passionnés de musique.</span></footer>
+  <script src="config.js"></script>
+  <script src="player.js"></script>
+</body>
+</html>
